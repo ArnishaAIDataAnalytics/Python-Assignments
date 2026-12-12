@@ -1,167 +1,61 @@
 # Python Assignments
 
-A practical starting point for learning Python through hands-on assignments and small projects. This repository is intended for beginners and is not tied to a specific assignment or course.
+A beginner-friendly place to practice Python through assignments and small projects. We are using Google Colab to write and run Python for now, so no local Python setup is needed.
 
-## Prerequisites
+## Getting Started in Google Colab
 
-Before getting started, you should have:
+1. Open Google Colab and create a new notebook.
+2. Rename the notebook to match the assignment or topic.
+3. Write Python in a code cell and run it with the play button or `Shift+Enter`.
+4. Add text cells to explain your approach, record observations, or answer questions.
+5. Save your notebook in Google Drive so you can return to it later.
 
-- A computer running Windows, macOS, or Linux
-- Basic familiarity with files, folders, and a terminal or command prompt
-- A text editor or IDE, such as [Visual Studio Code](https://code.visualstudio.com/)
-- [Python 3](https://www.python.org/downloads/) installed
-- Git if you plan to clone or contribute to the repository
-
-Check your Python installation:
-
-```bash
-python --version
-```
-
-On some systems, the command is `python3` instead:
-
-```bash
-python3 --version
-```
-
-## Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/ArnishaAIDataAnalytics/Python-Assignments.git
-cd Python-Assignments
-```
-
-If you already have the repository locally, open a terminal in the repository folder instead.
-
-### 2. Create a virtual environment
-
-A virtual environment keeps project dependencies separate from Python packages installed globally.
-
-**Windows:**
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-**macOS/Linux:**
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-When activated, your terminal prompt usually starts with `(.venv)`.
-
-### 3. Install dependencies
-
-If a future assignment includes a `requirements.txt` file, install it with:
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-No dependencies are required for basic Python examples that use only the standard library.
+Each code cell can be run on its own. If you change a cell, run it again; if results depend on earlier cells, run those cells first.
 
 ## Learning Path
 
-Work through these topics in order, practicing each one before moving to the next:
+Practice these topics in order, building on what you have learned:
 
-1. **Python basics:** comments, variables, data types, and operator precedence
-2. **Input and output:** `input()`, `print()`, formatting, and string methods
-3. **Control flow:** `if`, `else`, `elif`, `for`, `while`, `break`, and `continue`
+1. **Python basics:** comments, variables, data types, and operators
+2. **Input and output:** displaying results, strings, and formatted text
+3. **Control flow:** conditions, loops, and choosing what code runs
 4. **Data structures:** lists, tuples, dictionaries, and sets
-5. **Functions:** parameters, return values, scope, and reusable code
-6. **Modules and packages:** imports, standard-library modules, and project structure
-7. **Files:** reading and writing text and CSV files
-8. **Errors and debugging:** exceptions, `try`/`except`, traceback messages, and the debugger
-9. **Object-oriented programming:** classes, objects, methods, inheritance, and composition
-10. **Testing:** assertions, `unittest`, or `pytest`
-11. **Small projects:** calculators, quizzes, file tools, data analysis, and APIs
+5. **Functions:** parameters, return values, and reusable code
+6. **Working with data:** reading tables, basic calculations, and simple visualizations
+7. **Errors and debugging:** understanding error messages and checking intermediate results
+8. **Small projects:** combine topics to solve a problem of your choice
 
-For every assignment, try to understand the problem, outline a solution, write code, test edge cases, and improve the implementation.
+For each assignment, understand the task, plan a solution, write and run your code, check the results, and refine your work.
 
 ## Running Python Examples
 
-Run a Python file from the repository root:
+Enter Python directly in a Colab code cell. For example:
 
-```bash
-python filename.py
+```python
+name = "Python learner"
+print(f"Hello, {name}!")
 ```
 
-If `python` is not available on your system, use `python3`:
+Run the cell to see its output below. You can experiment by changing the value of `name` and running the cell again.
 
-```bash
-python3 filename.py
-```
+## Practice Ideas
 
-To experiment interactively:
+- Write a program that converts temperatures or distances.
+- Make a number guessing game using conditions and loops.
+- Store a small collection of items in a list or dictionary and summarize it.
+- Read a small table of data, calculate simple statistics, and explain the result.
+- Create a short project that combines functions, data structures, and user input.
 
-```bash
-python
-```
+Try solving each problem yourself before checking examples. Test more than one input, and use print statements or separate cells to inspect values when something does not work as expected.
 
-In the interactive prompt, enter `exit()` or press `Ctrl+D` (`Ctrl+Z` followed by Enter on Windows) to quit.
+## Using This Repository
 
-## Repository Use
+Use a separate Colab notebook for each assignment or project. Give notebooks clear names, such as `01-python-basics` or `02-control-flow`, and organize related work into folders when useful.
 
-Keep assignments organized and easy to identify:
+In each notebook:
 
-```text
-Python-Assignments/
-|-- README.md
-|-- assignments/
-|   |-- 01-variables/
-|   |   |-- README.md
-|   |   `-- solution.py
-|   `-- 02-control-flow/
-|       |-- README.md
-|       `-- solution.py
-`-- projects/
-    `-- example-project/
-        `-- main.py
-```
-
-Suggested workflow:
-
-1. Create or update an assignment folder.
-2. Read the assignment instructions carefully.
-3. Write a solution in a `.py` file.
-4. Include clear variable names, comments, and a simple test or example.
-5. Run the program and test normal, boundary, and invalid inputs.
-6. Review the code for repeated logic and opportunities to simplify it.
-
-Example output-based check:
-
-```bash
-python assignments/01-variables/solution.py
-```
-
-## Practice Resources
-
-- [Python Official Tutorial](https://docs.python.org/3/tutorial/)
-- [Python Standard Library](https://docs.python.org/3/library/)
-- [Python Exercises](https://www.w3schools.com/python/python_exercises.asp)
-- [Exercism Python Track](https://exercism.org/tracks/python)
-- [W3Schools Python Tutorial](https://www.w3schools.com/python/)
-- [Real Python](https://realpython.com/)
-- [HackerRank Python](https://www.hackerrank.com/domains/python)
-- [LeetCode](https://leetcode.com/)
-
-Choose resources that encourage solving problems yourself. Read the documentation, sketch an approach, and debug errors before looking for an answer.
-
-## Helpful Git Commands
-
-```bash
-git status
-git switch -c your-feature-name
-git add README.md
-git diff -- README.md
-git commit -m "Update README"
-git push -u origin your-feature-name
-```
-
-Always review `git diff` before committing to make sure only the intended files changed.
+- Start with a title and a brief description of the task.
+- Keep each step focused in its own code or text cell.
+- Use clear variable names and add explanations where they help.
+- Run the notebook from top to bottom before considering the work complete.
+- Check that outputs match the task and that the notebook is saved.
